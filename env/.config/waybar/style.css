@@ -7,6 +7,16 @@
     min-height: 0;
 }
 
+
+.modules-left {
+  margin-left: 5px;
+}
+
+.modules-right {
+  margin-right: 5px;
+}
+
+
 window#waybar {
     background: rgba(21, 18, 27, 0);
     color: #cdd6f4;
@@ -88,11 +98,13 @@ tooltip {
     margin-right: 10px;
 }
 
+
 #workspaces {
     background: #1e1e2e;
     border-radius: 10px;
     margin-left: 10px;
-    padding-right: 0px;
+    margin-right: 5px;
+    padding-right: 5px;
     padding-left: 5px;
 }
 #window {

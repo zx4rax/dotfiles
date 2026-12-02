@@ -1,14 +1,34 @@
 {
+    "reload_style_on_change": true,
     "layer": "top",
     "position": "top",
     "mod": "dock",
+    "spacing": 0,
     "exclusive": true,
     "passthrough": false,
     "gtk-layer-shell": true,
     "height": 40,
-    "modules-left": ["hyprland/workspaces","clock"],
-    "modules-center": ["hyprland/window"],
-    "modules-right": ["network", "bluetooth","temperature","cpu","memory","battery","backlight","pulseaudio","pulseaudio#microphone","tray","hyprland/language","custom/power"],
+    "modules-left": [
+        "hyprland/workspaces",
+        "clock"
+    ],
+    "modules-center": [
+        "hyprland/window"
+    ],
+    "modules-right": [
+        "network",
+        "bluetooth",
+        "temperature",
+        "cpu","memory",
+        "battery",
+        "backlight",
+        "pulseaudio",
+        "pulseaudio#microphone",
+        "tray",
+        "hyprland/language",
+        "custom/power"
+    ],
+
     "hyprland/window": {
         "format": "{}"
     },
@@ -67,7 +87,7 @@
     },
     "custom/power": {
         "format":"⏻",
-        "on-click": "nwg-bar",
+        "on-click": "nwg-bar"
     },
     "battery": {
         "states": {
@@ -115,7 +135,7 @@
     },
     "temperature": {
         "thermal-zone": 1,
-        "format": "{temperatureF}°F ",
+        "format": "{temperatureC}°C ",
         "critical-threshold": 80,
         "format-critical": "{temperatureC}°C "
     },
